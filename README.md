@@ -1,2 +1,2 @@
-# Jurnal On
+# Jurnal
 untuk isi perkembangan
